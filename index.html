@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SNEAKZONE — преміальний магазин кросівок</title>
+  <meta name="description" content="Nike, Jordan, Adidas, New Balance. Оригінальні кросівки з доставкою по Україні." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%9F%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body data-page="home">
+
+  <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand logo" href="index.html">SNEAK<span>ZONE</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Головна</a></li><li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li><li class="nav-item"><a class="nav-link" href="about.html">Про нас</a></li><li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+          <li class="nav-item"><a class="nav-link cart-link" href="cart.html"><i class="bi bi-bag-fill"></i> Кошик <span class="cart-badge" data-badge hidden>0</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="heroCarousel" class="carousel slide hero" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item hero-slide active" data-bs-interval="5000">
+        <div class="container hero-inner d-flex align-items-center">
+          <div class="row align-items-center g-4 w-100">
+            <div class="col-lg-6">
+              <div class="eyebrow">Nike · Jordan · Adidas · New Balance</div>
+              <h1>Знайди свою пару</h1>
+              <p>Оригінальні кросівки Nike, Jordan, Adidas та New Balance. Прямі поставки, чесні ціни, доставка по всій Україні.</p>
+              <a href="catalog.html" class="btn btn-light btn-lg px-5">Дивитися каталог</a>
+            </div>
+            <div class="col-lg-6 text-center"><img class="hero-img" src="images/dunk-low.png" alt="Nike SB Dunk Low" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item hero-slide" data-bs-interval="5000">
+        <div class="container hero-inner d-flex align-items-center">
+          <div class="row align-items-center g-4 w-100">
+            <div class="col-lg-6">
+              <div class="eyebrow">Новинки</div>
+              <h1>Нові надходження</h1>
+              <p>Свіжі релізи вже в наявності — встигни обрати свій розмір.</p>
+              <a href="catalog.html" class="btn btn-light btn-lg px-5">До новинок</a>
+            </div>
+            <div class="col-lg-6 text-center"><img class="hero-img" src="images/nb1080.png" alt="New Balance Fresh Foam 1080" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item hero-slide" data-bs-interval="5000">
+        <div class="container hero-inner d-flex align-items-center">
+          <div class="row align-items-center g-4 w-100">
+            <div class="col-lg-6">
+              <div class="eyebrow">Гарантія</div>
+              <h1>Обмін розміру</h1>
+              <p>Не підійшов розмір — безкоштовний обмін протягом 14 днів.</p>
+              <a href="about.html" class="btn btn-light btn-lg px-5">Дізнатись більше</a>
+            </div>
+            <div class="col-lg-6 text-center"><img class="hero-img" src="images/nb550.png" alt="New Balance 550" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Назад</span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Далі</span></button>
+  </div>
+
+  <section class="container pt-5"><div class="row g-3"><div class="col-6 col-md-3"><a class="brand-tile" href="catalog.html?brand=Nike">Nike</a></div><div class="col-6 col-md-3"><a class="brand-tile" href="catalog.html?brand=Jordan">Jordan</a></div><div class="col-6 col-md-3"><a class="brand-tile" href="catalog.html?brand=Adidas">Adidas</a></div><div class="col-6 col-md-3"><a class="brand-tile" href="catalog.html?brand=New%20Balance">New Balance</a></div></div></section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Популярні моделі</h2><a href="catalog.html">Увесь каталог</a></div>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4" id="featured"></div>
+    </div>
+  </section>
+
+  <section class="benefits py-5"><div class="container"><div class="row g-4 text-center"><div class="col-6 col-lg-3 benefit"><i class="bi bi-patch-check"></i><h3>Лише оригінал</h3><p>Прямі поставки від офіційних дистриб'юторів, без підробок.</p></div><div class="col-6 col-lg-3 benefit"><i class="bi bi-truck"></i><h3>Доставка по Україні</h3><p>Відправлення Новою поштою в день замовлення за умови оплати до 15:00.</p></div><div class="col-6 col-lg-3 benefit"><i class="bi bi-arrow-repeat"></i><h3>Обмін розміру</h3><p>Не підійшов розмір — безкоштовний обмін протягом 14 днів.</p></div><div class="col-6 col-lg-3 benefit"><i class="bi bi-credit-card"></i><h3>Оплата будь-яким способом</h3><p>Картка онлайн, накладений платіж або переказ на IBAN.</p></div></div></div></section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><h2>Нові надходження</h2><a href="catalog.html">Увесь каталог</a></div>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4" id="fresh"></div>
+    </div>
+  </section>
+
+  <section class="section bg-paper">
+    <div class="container">
+      <div class="section-head"><h2>Відгуки покупців</h2></div>
+      <div class="row row-cols-1 row-cols-md-3 g-4" id="reviews"></div>
+    </div>
+  </section>
+
+  <section class="faq section" data-bs-theme="dark">
+    <div class="container">
+      <h2 class="text-center mb-4">Часті питання</h2>
+      <div class="accordion mx-auto" id="faqAcc" style="max-width:760px">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false">Як оформити замовлення?</button></h3>
+          <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Обираєте модель, розмір, додаєте в кошик і переходите до оформлення. Вказуєте місто та відділення Нової пошти — і готово.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false">Як підібрати розмір?</button></h3>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">На сторінці кожного товару є таблиця розмірів. Якщо сумніваєтесь — напишіть нам, підкажемо.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false">Скільки йде доставка?</button></h3>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Відправляємо Новою поштою, зазвичай у день замовлення (якщо підтверджено до 15:00). По Україні 1–3 дні.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false">Чи можна повернути або обміняти?</button></h3>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Так, обмін розміру безкоштовний протягом 14 днів, якщо пару не носили.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container pt-5 pb-4">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <span class="logo">SNEAK<span>ZONE</span></span>
+          <p class="small pe-lg-5">Преміальний streetwear-магазин кросівок. Оригінальне взуття з доставкою по Україні.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 offset-lg-1">
+          <h5>Магазин</h5>
+          <a href="catalog.html">Каталог</a>
+          <a href="about.html">Про нас</a>
+          <a href="contacts.html">Контакти</a>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Покупцям</h5>
+          <a href="cart.html">Кошик</a>
+          <a href="checkout.html">Оформлення замовлення</a>
+        </div>
+      </div>
+      <div class="footer-bottom pt-3 mt-4">© 2026 SNEAKZONE. Товари в каталозі — демонстраційні дані для прикладу магазину.</div>
+    </div>
+  </footer>
+
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+    <div id="toast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite">
+      <div class="d-flex">
+        <div class="toast-body" id="toastText"></div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрити"></button>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" id="toTop" class="btn btn-dark rounded-circle position-fixed bottom-0 end-0 m-3 d-none" aria-label="Нагору"><i class="bi bi-chevron-up fs-5"></i></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
